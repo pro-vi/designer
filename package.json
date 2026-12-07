@@ -46,7 +46,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.135.0",
     "@modelcontextprotocol/sdk": "^1.26.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "fflate": "^0.8.3",
     "zod": "^4.4.3"
   },
