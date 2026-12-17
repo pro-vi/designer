@@ -1,5 +1,8 @@
 version: 2
 
+# Version updates are paused: a limit of 0 stops Dependabot from opening pull
+# requests. To resume, set npm back to 5 and drop the github-actions limit.
+
 # Weekly cadence — daily would create more PR noise than this single-package
 # repo can absorb. Lockfile-refresh.yml catches any transitive drift dependabot
 # misses.
@@ -11,7 +14,7 @@ updates:
       day: monday
       time: '09:00'
       timezone: America/Los_Angeles
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
     labels:
       - dependencies
     # Group patch + minor bumps so a chatty week doesn't drown out feature PRs.
@@ -39,6 +42,7 @@ updates:
     directory: '/'
     schedule:
       interval: monthly
+    open-pull-requests-limit: 0
     labels:
       - dependencies
       - github-actions
